@@ -1,0 +1,124 @@
+.showcase {
+	height: 700px;
+	position: relative;
+}
+
+.showcase h1 {
+	font-size: 40px;
+	position: center;
+	text-align: center;
+}
+
+.showcase p {
+	margin: 20px 0;
+	text-align: center;
+}
+
+.showcase .flex {
+	overflow: visible;
+	justify-content: center;
+}
+
+.features {
+	height: auto 500px;
+	margin: 50px 0;
+}
+
+.features h3 {
+	text-align: center;
+	font-size: 25px;
+	font-weight: 400;
+}
+
+.features p {
+	text-align: center;
+}
+
+.features img {
+	border-radius: 5px;
+	justify-self: center;
+	
+	width: 55%;
+}
+
+.mobile {
+	display: none;
+}
+
+@media (max-width: 768px) {
+	.features img {
+		width: 100%;
+	}
+}
+
+@media (max-width: 450px) {
+	.showcase {
+		height: 450px;
+	}
+
+	.showcase .buttons {
+		flex-direction: column;
+	}
+
+	.showcase h1 {
+		font-size: 25px;
+	}
+
+	.showcase p {
+		font-size: 14px;
+	}
+
+	.showcase a {
+		width: 100%;
+		text-align: center;
+	}
+
+	.features .grid {
+		grid-template-columns: 1fr;
+		grid-template-rows: 1fr;
+	}
+
+	.desktop {
+		display: none;
+	}
+
+	.mobile {
+		display: block;
+	}
+}
+.footertext {
+	text-align: left;
+	font-family: Inter;
+	padding: 5px;
+	padding-left: 50px;
+	margin: 10px;
+}
+
+.titlefooter {
+	font-size: 150%;
+	font-family: Inter;
+	padding-left: 50px;
+	margin: 10px;
+	font-weight: bold;
+}
+.projects {
+	font-family: Inter;
+}
+.projectsp {
+	font-family: Inter;
+	font-size: 25px;
+	
+}
+.bordersp {
+	border-width: 3px;
+	background-color: black;
+	padding: 0.01%;
+	border-style: solid;
+	border-color: black;
+	
+}
+.contacts {
+	color: black;
+	font-size: 40px;
+	font-family: Inter;
+}
